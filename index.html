@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Minimarket Rosita — Frescura & Tradición</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- CURSOR -->
+<div class="cursor" id="cur"></div>
+<div class="cursor-ring" id="ring"></div>
+
+<!-- NAV -->
+<nav id="nav">
+  <div class="nav-logo">
+    <span class="nav-logo-main">Rosita</span>
+    <span class="nav-logo-sub">Minimarket · Est. 2009</span>
+  </div>
+  <ul>
+    <li><a href="#categorias">Categorías</a></li>
+    <li><a href="#productos">Productos</a></li>
+    <li><a href="#ofertas">Ofertas</a></li>
+    <li><a href="#nosotros">Nosotros</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ul>
+  <a href="tel:+593987654321" class="nav-tel">
+    <span class="nav-tel-dot"></span>
+    +593 98 765 4321
+  </a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <div class="hero-eyebrow">
+      <div class="hero-eyebrow-line"></div>
+      <span class="hero-eyebrow-text">Tu tienda de confianza</span>
+    </div>
+    <h1 class="hero-h1">
+      Frescura<br>
+      <em>de siempre,</em><br>
+      <strong>calidad real</strong>
+    </h1>
+    <p class="hero-desc-left">En Minimarket Rosita encontrarás todo lo que necesitas para el hogar. Más de 15 años llevando frescura, honestidad y buen precio a tu mesa.</p>
+    <div class="hero-ctas">
+      <a href="#productos" class="btn-gold">Ver Productos</a>
+      <a href="#ofertas" class="btn-ghost">
+        <span class="btn-ghost-arrow">↓</span>
+        Ofertas del día
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="hero-right-bg-text">R</div>
+    <div class="floating-cards-wrap">
+      <div class="fcard">
+        <span class="fcard-emoji">🥛</span>
+        <div class="fcard-label">Lácteos</div>
+        <div class="fcard-val">Frescos hoy</div>
+      </div>
+      <div class="fcard">
+        <span class="fcard-emoji">🥦</span>
+        <div class="fcard-label">Verduras</div>
+        <div class="fcard-val">Del mercado</div>
+      </div>
+      <div class="fcard">
+        <span class="fcard-emoji">🍎</span>
+        <div class="fcard-label">Frutas</div>
+        <div class="fcard-val">Temporada</div>
+      </div>
+      <div class="fcard">
+        <span class="fcard-emoji">🧴</span>
+        <div class="fcard-label">Hogar</div>
+        <div class="fcard-val">Completo</div>
+      </div>
+    </div>
+    <div style="background:var(--green);border-radius:14px;padding:24px 28px;display:flex;align-items:center;gap:20px;">
+      <span style="font-size:36px;">⭐</span>
+      <div>
+        <div style="font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;color:white;line-height:1;">4.9 / 5.0</div>
+        <div style="font-size:12px;color:rgba(255,255,255,0.6);margin-top:4px;font-weight:300;">+1,200 clientes satisfechos en nuestra comunidad</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker-wrap">
+  <div class="ticker" id="ticker">
+    <div class="ticker-item">🌿 Productos frescos cada mañana <span class="ticker-sep">✦</span></div>
+    <div class="ticker-item">Abierto 7 días a la semana <span class="ticker-sep">✦</span></div>
+    <div class="ticker-item">Más de 500 productos disponibles <span class="ticker-sep">✦</span></div>
+    <div class="ticker-item">💰 Los mejores precios del vecindario <span class="ticker-sep">✦</span></div>
+    <div class="ticker-item">Atención personalizada garantizada <span class="ticker-sep">✦</span></div>
+    <div class="ticker-item">🏆 15 años de confianza y tradición <span class="ticker-sep">✦</span></div>
+    <div class="ticker-item">🌿 Productos frescos cada mañana <span class="ticker-sep">✦</span></div>
+    <div class="ticker-item">Abierto 7 días a la semana <span class="ticker-sep">✦</span></div>
+    <div class="ticker-item">Más de 500 productos disponibles <span class="ticker-sep">✦</span></div>
+    <div class="ticker-item">💰 Los mejores precios del vecindario <span class="ticker-sep">✦</span></div>
+    <div class="ticker-item">Atención personalizada garantizada <span class="ticker-sep">✦</span></div>
+    <div class="ticker-item">🏆 15 años de confianza y tradición <span class="ticker-sep">✦</span></div>
+  </div>
+</div>
+
+<!-- STATS BAR -->
+<div class="stats-bar">
+  <div class="stat-item reveal">
+    <span class="stat-big">500<span class="stat-unit">+</span></span>
+    <div class="stat-lbl">Productos disponibles</div>
+  </div>
+  <div class="stat-item reveal reveal-delay-1">
+    <span class="stat-big">15<span class="stat-unit">+</span></span>
+    <div class="stat-lbl">Años de experiencia</div>
+  </div>
+  <div class="stat-item reveal reveal-delay-2">
+    <span class="stat-big">4.9<span class="stat-unit">★</span></span>
+    <div class="stat-lbl">Calificación clientes</div>
+  </div>
+  <div class="stat-item reveal reveal-delay-3">
+    <span class="stat-big">7<span class="stat-unit">d</span></span>
+    <div class="stat-lbl">Abierto toda la semana</div>
+  </div>
+</div>
+
+<!-- CATEGORÍAS -->
+<section class="cats-section section-pad" id="categorias">
+  <div class="cats-layout">
+    <div class="cats-intro reveal">
+      <div class="eyebrow"><div class="eyebrow-line"></div><span class="eyebrow-text">Lo que ofrecemos</span></div>
+      <h2 class="serif">Todo en un<br><em>solo lugar</em></h2>
+      <p>Organizamos nuestra tienda para que encuentres exactamente lo que buscas. Desde lo más básico hasta lo especial.</p>
+      <a href="#productos" class="btn-gold" style="display:inline-block;text-decoration:none;">Explorar productos</a>
+    </div>
+    <div class="cats-grid">
+      <a href="#productos" class="cat-tile reveal">
+        <span class="cat-tile-emoji">🥩</span>
+        <div class="cat-tile-info">
+          <div class="cat-tile-name">Carnes y Embutidos</div>
+          <div class="cat-tile-count">+40 productos</div>
+        </div>
+        <span class="cat-tile-arrow">→</span>
+      </a>
+      <a href="#productos" class="cat-tile reveal reveal-delay-1">
+        <span class="cat-tile-emoji">🥛</span>
+        <div class="cat-tile-info">
+          <div class="cat-tile-name">Lácteos</div>
+          <div class="cat-tile-count">+30 productos</div>
+        </div>
+        <span class="cat-tile-arrow">→</span>
+      </a>
+      <a href="#productos" class="cat-tile reveal">
+        <span class="cat-tile-emoji">🍎</span>
+        <div class="cat-tile-info">
+          <div class="cat-tile-name">Frutas y Verduras</div>
+          <div class="cat-tile-count">+60 productos</div>
+        </div>
+        <span class="cat-tile-arrow">→</span>
+      </a>
+      <a href="#productos" class="cat-tile reveal reveal-delay-1">
+        <span class="cat-tile-emoji">🥫</span>
+        <div class="cat-tile-info">
+          <div class="cat-tile-name">Abarrotes</div>
+          <div class="cat-tile-count">+120 productos</div>
+        </div>
+        <span class="cat-tile-arrow">→</span>
+      </a>
+      <a href="#productos" class="cat-tile reveal">
+        <span class="cat-tile-emoji">🥤</span>
+        <div class="cat-tile-info">
+          <div class="cat-tile-name">Bebidas</div>
+          <div class="cat-tile-count">+50 productos</div>
+        </div>
+        <span class="cat-tile-arrow">→</span>
+      </a>
+      <a href="#productos" class="cat-tile reveal reveal-delay-1">
+        <span class="cat-tile-emoji">🍞</span>
+        <div class="cat-tile-info">
+          <div class="cat-tile-name">Panadería</div>
+          <div class="cat-tile-count">+25 productos</div>
+        </div>
+        <span class="cat-tile-arrow">→</span>
+      </a>
+      <a href="#productos" class="cat-tile reveal">
+        <span class="cat-tile-emoji">🧴</span>
+        <div class="cat-tile-info">
+          <div class="cat-tile-name">Limpieza y Hogar</div>
+          <div class="cat-tile-count">+80 productos</div>
+        </div>
+        <span class="cat-tile-arrow">→</span>
+      </a>
+      <a href="#productos" class="cat-tile reveal reveal-delay-1">
+        <span class="cat-tile-emoji">🍬</span>
+        <div class="cat-tile-info">
+          <div class="cat-tile-name">Snacks y Dulces</div>
+          <div class="cat-tile-count">+70 productos</div>
+        </div>
+        <span class="cat-tile-arrow">→</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTOS -->
+<section class="productos-section section-pad" id="productos">
+  <div style="max-width:1200px;margin:0 auto;">
+    <div class="prods-header reveal">
+      <div>
+        <div class="eyebrow"><div class="eyebrow-line"></div><span class="eyebrow-text">Selección del día</span></div>
+        <h2 class="serif">Productos<br><em>Destacados</em></h2>
+      </div>
+      <div class="prods-filters">
+        <button class="filter-btn active" onclick="filtrar(this,'todos')">Todos</button>
+        <button class="filter-btn" onclick="filtrar(this,'oferta')">Ofertas</button>
+        <button class="filter-btn" onclick="filtrar(this,'nuevo')">Nuevos</button>
+        <button class="filter-btn" onclick="filtrar(this,'popular')">Populares</button>
+      </div>
+    </div>
+    <div class="prods-grid">
+      <div class="prod-card reveal" data-cat="nuevo">
+        <div class="prod-img-area">🥛<span class="prod-badge nuevo">Nuevo</span></div>
+        <div class="prod-body">
+          <div class="prod-cat">Lácteos</div>
+          <div class="prod-name">Leche Entera</div>
+          <div class="prod-detail">1 Litro · Nutrileche</div>
+          <div class="prod-footer">
+            <div class="prod-prices"><span class="prod-price">$1.20</span></div>
+            <button class="btn-add" onclick="addCart(this)">+</button>
+          </div>
+        </div>
+      </div>
+      <div class="prod-card reveal reveal-delay-1" data-cat="oferta">
+        <div class="prod-img-area">🍞<span class="prod-badge oferta">-20%</span></div>
+        <div class="prod-body">
+          <div class="prod-cat">Panadería</div>
+          <div class="prod-name">Pan de Molde</div>
+          <div class="prod-detail">500g · Bimbo</div>
+          <div class="prod-footer">
+            <div class="prod-prices">
+              <span class="prod-antes">$2.00</span>
+              <span class="prod-price">$1.60</span>
+            </div>
+            <button class="btn-add" onclick="addCart(this)">+</button>
+          </div>
+        </div>
+      </div>
+      <div class="prod-card reveal reveal-delay-2" data-cat="popular">
+        <div class="prod-img-area">🍎<span class="prod-badge popular">Popular</span></div>
+        <div class="prod-body">
+          <div class="prod-cat">Frutas</div>
+          <div class="prod-name">Manzanas Rojas</div>
+          <div class="prod-detail">Por libra · Frescas</div>
+          <div class="prod-footer">
+            <div class="prod-prices"><span class="prod-price">$0.80</span></div>
+            <button class="btn-add" onclick="addCart(this)">+</button>
+          </div>
+        </div>
+      </div>
+      <div class="prod-card reveal" data-cat="oferta">
+        <div class="prod-img-area">🥚<span class="prod-badge oferta">-15%</span></div>
+        <div class="prod-body">
+          <div class="prod-cat">Granja</div>
+          <div class="prod-name">Huevos Frescos</div>
+          <div class="prod-detail">Docena · Granja local</div>
+          <div class="prod-footer">
+            <div class="prod-prices">
+              <span class="prod-antes">$2.60</span>
+              <span class="prod-price">$2.20</span>
+            </div>
+            <button class="btn-add" onclick="addCart(this)">+</button>
+          </div>
+        </div>
+      </div>
+      <div class="prod-card reveal reveal-delay-1" data-cat="popular">
+        <div class="prod-img-area">🧃<span class="prod-badge popular">Popular</span></div>
+        <div class="prod-body">
+          <div class="prod-cat">Bebidas</div>
+          <div class="prod-name">Jugo de Naranja</div>
+          <div class="prod-detail">1 Litro · Sunny</div>
+          <div class="prod-footer">
+            <div class="prod-prices"><span class="prod-price">$1.40</span></div>
+            <button class="btn-add" onclick="addCart(this)">+</button>
+          </div>
+        </div>
+      </div>
+      <div class="prod-card reveal reveal-delay-2" data-cat="nuevo">
+        <div class="prod-img-area">🍚<span class="prod-badge nuevo">Nuevo</span></div>
+        <div class="prod-body">
+          <div class="prod-cat">Abarrotes</div>
+          <div class="prod-name">Arroz Extra</div>
+          <div class="prod-detail">2 kg · Gustadina</div>
+          <div class="prod-footer">
+            <div class="prod-prices"><span class="prod-price">$2.50</span></div>
+            <button class="btn-add" onclick="addCart(this)">+</button>
+          </div>
+        </div>
+      </div>
+      <div class="prod-card reveal" data-cat="popular">
+        <div class="prod-img-area">🧴<span class="prod-badge popular">Popular</span></div>
+        <div class="prod-body">
+          <div class="prod-cat">Limpieza</div>
+          <div class="prod-name">Jabón Líquido</div>
+          <div class="prod-detail">500ml · Axion</div>
+          <div class="prod-footer">
+            <div class="prod-prices"><span class="prod-price">$1.85</span></div>
+            <button class="btn-add" onclick="addCart(this)">+</button>
+          </div>
+        </div>
+      </div>
+      <div class="prod-card reveal reveal-delay-1" data-cat="oferta">
+        <div class="prod-img-area">☕<span class="prod-badge oferta">-10%</span></div>
+        <div class="prod-body">
+          <div class="prod-cat">Bebidas calientes</div>
+          <div class="prod-name">Café Molido</div>
+          <div class="prod-detail">250g · Nescafé</div>
+          <div class="prod-footer">
+            <div class="prod-prices">
+              <span class="prod-antes">$4.00</span>
+              <span class="prod-price">$3.60</span>
+            </div>
+            <button class="btn-add" onclick="addCart(this)">+</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BANNER OFERTA -->
+<section class="banner-oferta" id="ofertas">
+  <div class="banner-inner">
+    <div class="banner-left reveal">
+      <div class="eyebrow"><div class="eyebrow-line"></div><span class="eyebrow-text">Oferta del día</span></div>
+      <h2 class="serif">Descuentos <em>exclusivos</em><br>solo por hoy</h2>
+      <p class="body-lg">Seleccionamos los mejores productos con descuentos especiales. Válido mientras dure el stock. No te los pierdas.</p>
+      <div class="countdown-row">
+        <div class="cbox"><span class="cbox-num" id="h">08</span><span class="cbox-lbl">Horas</span></div>
+        <div class="cbox"><span class="cbox-num" id="m">45</span><span class="cbox-lbl">Min</span></div>
+        <div class="cbox"><span class="cbox-num" id="s">30</span><span class="cbox-lbl">Seg</span></div>
+      </div>
+      <a href="#contacto" class="btn-gold" style="display:inline-block;text-decoration:none;">Consultar disponibilidad</a>
+    </div>
+    <div class="oferta-grid reveal">
+      <div class="oferta-tile">
+        <span class="oferta-emoji">🥩</span>
+        <div class="oferta-name">Pechuga de Pollo / kg</div>
+        <div class="oferta-prices">
+          <span class="oferta-nuevo">$2.99</span>
+          <span class="oferta-viejo">$3.80</span>
+        </div>
+      </div>
+      <div class="oferta-tile">
+        <span class="oferta-emoji">🧈</span>
+        <div class="oferta-name">Mantequilla 200g</div>
+        <div class="oferta-prices">
+          <span class="oferta-nuevo">$1.75</span>
+          <span class="oferta-viejo">$2.20</span>
+        </div>
+      </div>
+      <div class="oferta-tile">
+        <span class="oferta-emoji">🍅</span>
+        <div class="oferta-name">Tomates riñón / kg</div>
+        <div class="oferta-prices">
+          <span class="oferta-nuevo">$0.85</span>
+          <span class="oferta-viejo">$1.20</span>
+        </div>
+      </div>
+      <div class="oferta-tile">
+        <span class="oferta-emoji">🫙</span>
+        <div class="oferta-name">Aceite Girasol 1L</div>
+        <div class="oferta-prices">
+          <span class="oferta-nuevo">$2.80</span>
+          <span class="oferta-viejo">$3.50</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CARACTERÍSTICAS -->
+<section class="features-section" id="nosotros">
+  <div class="features-layout">
+    <div class="features-intro reveal">
+      <div class="eyebrow"><div class="eyebrow-line"></div><span class="eyebrow-text">Nuestro compromiso</span></div>
+      <h2 class="serif">Por qué elegir<br><em>Rosita</em></h2>
+      <p>Más de 15 años construyendo confianza en nuestra comunidad. Aquí lo que nos diferencia.</p>
+    </div>
+    <div class="features-list">
+      <div class="feature-row reveal">
+        <div class="feature-num">01</div>
+        <div class="feature-content">
+          <div class="feature-title">Productos frescos cada mañana</div>
+          <p class="feature-desc">Recibimos mercadería fresca directamente de proveedores locales todas las mañanas. Lo que ves en nuestra tienda llegó hoy.</p>
+          <span class="feature-tag">🌿 Frescura garantizada</span>
+        </div>
+      </div>
+      <div class="feature-row reveal">
+        <div class="feature-num">02</div>
+        <div class="feature-content">
+          <div class="feature-title">Precios honestos y transparentes</div>
+          <p class="feature-desc">Trabajamos directamente con productores locales para eliminar intermediarios y trasladarte el ahorro real.</p>
+          <span class="feature-tag">💰 Sin sorpresas</span>
+        </div>
+      </div>
+      <div class="feature-row reveal">
+        <div class="feature-num">03</div>
+        <div class="feature-content">
+          <div class="feature-title">Atención como en familia</div>
+          <p class="feature-desc">Conocemos a nuestros clientes por su nombre. Un trato cercano, amable y de confianza que no encontrarás en un supermercado.</p>
+          <span class="feature-tag">❤️ Comunidad</span>
+        </div>
+      </div>
+      <div class="feature-row reveal">
+        <div class="feature-num">04</div>
+        <div class="feature-content">
+          <div class="feature-title">Abierto todos los días</div>
+          <p class="feature-desc">De lunes a domingo, de 7 AM a 9 PM. Siempre disponibles para lo que necesitas, cuando lo necesitas.</p>
+          <span class="feature-tag">🕗 7 AM – 9 PM</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIOS -->
+<section class="testimonios">
+  <div class="test-header reveal">
+    <div class="eyebrow" style="justify-content:center;"><div class="eyebrow-line"></div><span class="eyebrow-text">Lo que dicen de nosotros</span><div class="eyebrow-line"></div></div>
+    <h2 class="serif">Nuestros clientes<br><em>nos respaldan</em></h2>
+  </div>
+  <div class="test-grid">
+    <div class="test-card reveal">
+      <div class="test-stars">★★★★★</div>
+      <p class="test-text">"Llevo 8 años comprando en Rosita. Siempre tienen todo fresco y los precios son muy buenos. La señora Rosa me conoce y sabe exactamente lo que necesito."</p>
+      <div class="test-author">
+        <div class="test-avatar">👩</div>
+        <div>
+          <div class="test-name">Carmen Valdés</div>
+          <div class="test-loc">Cliente desde 2017</div>
+        </div>
+      </div>
+    </div>
+    <div class="test-card reveal reveal-delay-1">
+      <div class="test-stars">★★★★★</div>
+      <p class="test-text">"Lo que más me gusta es que siempre hay verduras frescas del día. No como en los supermercados que llevan días. Aquí la calidad se nota."</p>
+      <div class="test-author">
+        <div class="test-avatar">👨</div>
+        <div>
+          <div class="test-name">Marco Jiménez</div>
+          <div class="test-loc">Cliente desde 2020</div>
+        </div>
+      </div>
+    </div>
+    <div class="test-card reveal reveal-delay-2">
+      <div class="test-stars">★★★★★</div>
+      <p class="test-text">"Los precios son los mejores del barrio y el servicio es excelente. Son muy amables y siempre están listos para ayudarte. Mi tienda de toda la vida."</p>
+      <div class="test-author">
+        <div class="test-avatar">👩</div>
+        <div>
+          <div class="test-name">Sofía Montero</div>
+          <div class="test-loc">Cliente desde 2015</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="contacto-section" id="contacto">
+  <div class="contacto-layout">
+    <div class="contacto-left reveal">
+      <div class="eyebrow"><div class="eyebrow-line"></div><span class="eyebrow-text">Encuéntranos</span></div>
+      <h2 class="serif">Visítanos o<br><em>escríbenos</em></h2>
+      <p>Estamos listos para atenderte. Pasa por nuestra tienda o envíanos un mensaje y te responderemos enseguida.</p>
+      <div class="info-list">
+        <div class="info-row">
+          <div class="info-icon-box">📍</div>
+          <div>
+            <div class="info-lbl">Dirección</div>
+            <div class="info-val">Calle Principal 123, Barrio Centro</div>
+          </div>
+        </div>
+        <div class="info-row">
+          <div class="info-icon-box">📞</div>
+          <div>
+            <div class="info-lbl">Teléfono</div>
+            <div class="info-val">+593 98 765 4321</div>
+          </div>
+        </div>
+        <div class="info-row">
+          <div class="info-icon-box">🕗</div>
+          <div>
+            <div class="info-lbl">Horario</div>
+            <div class="info-val">Lun – Dom: 7:00 AM – 9:00 PM</div>
+          </div>
+        </div>
+        <div class="info-row">
+          <div class="info-icon-box">💬</div>
+          <div>
+            <div class="info-lbl">WhatsApp</div>
+            <div class="info-val">+593 98 765 4321</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- FORMULARIO FUNCIONANDO -->
+    <form class="contacto-form reveal"
+          action="https://formspree.io/f/xojrjbay"
+          method="POST">
+
+      <div class="form-head">
+        <div class="form-title-txt">Envíanos un mensaje</div>
+        <div class="form-sub-txt">Te respondemos en menos de una hora en horario de atención.</div>
+      </div>
+
+      <div class="fg">
+        <label class="lbl">Nombre completo</label>
+        <input class="inp" type="text" name="nombre" placeholder="Ej: María García" required>
+      </div>
+
+      <div class="fg">
+        <label class="lbl">Teléfono o WhatsApp</label>
+        <input class="inp" type="tel" name="telefono" placeholder="+593 ...">
+      </div>
+
+      <div class="fg">
+        <label class="lbl">Asunto</label>
+        <input class="inp" type="text" name="asunto" placeholder="Consulta, pedido, información...">
+      </div>
+
+      <div class="fg">
+        <label class="lbl">Mensaje</label>
+        <textarea class="inp" name="mensaje" placeholder="Cuéntanos en qué podemos ayudarte..." required></textarea>
+      </div>
+
+      <button class="btn-send" type="submit">Enviar mensaje</button>
+    </form>
+    <!-- FIN FORMULARIO -->
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-logo-main">Rosita</div>
+      <p class="footer-tagline">Tu minimarket de confianza. Calidad, frescura y los mejores precios para tu familia, todos los días del año.</p>
+      <div class="footer-badge-hrs">🕗 &nbsp;Abierto 7AM – 9PM · Todos los días</div>
+    </div>
+    <div>
+      <div class="footer-col-title">Secciones</div>
+      <ul class="footer-links">
+        <li><a href="#categorias">Abarrotes</a></li>
+        <li><a href="#categorias">Frutas y Verduras</a></li>
+        <li><a href="#categorias">Lácteos</a></li>
+        <li><a href="#categorias">Bebidas</a></li>
+        <li><a href="#categorias">Limpieza</a></li>
+        <li><a href="#categorias">Snacks</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Información</div>
+      <ul class="footer-links">
+        <li><a href="#nosotros">Sobre nosotros</a></li>
+        <li><a href="#ofertas">Ofertas del día</a></li>
+        <li><a href="#productos">Productos</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-title">Contacto</div>
+      <ul class="footer-links">
+        <li><a href="#">📍 Calle Principal 123</a></li>
+        <li><a href="#">📞 +593 98 765 4321</a></li>
+        <li><a href="#">💬 WhatsApp directo</a></li>
+        <li><a href="#">✉️ Enviar mensaje</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2025 <strong style="color:rgba(255,255,255,0.4);">Minimarket Rosita</strong>. Todos los derechos reservados.</div>
+    <div class="socials">
+      <a class="social-ico" href="#">f</a>
+      <a class="social-ico" href="#">ig</a>
+      <a class="social-ico" href="#">in</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+// CURSOR
+const cur=document.getElementById('cur'),ring=document.getElementById('ring');
+let mx=0,my=0,rx=0,ry=0;
+document.addEventListener('mousemove',e=>{
+  mx=e.clientX;my=e.clientY;
+  cur.style.left=(mx-4)+'px';cur.style.top=(my-4)+'px';
+});
+function animRing(){
+  rx+=(mx-rx)*0.12;ry+=(my-ry)*0.12;
+  ring.style.left=(rx-18)+'px';ring.style.top=(ry-18)+'px';
+  requestAnimationFrame(animRing);
+}animRing();
+
+document.querySelectorAll('a,button').forEach(el=>{
+  el.addEventListener('mouseenter',()=>{
+    ring.style.width='52px';ring.style.height='52px';
+    ring.style.opacity='0.4';
+    cur.style.transform='scale(2)';
+  });
+  el.addEventListener('mouseleave',()=>{
+    ring.style.width='36px';ring.style.height='36px';
+    ring.style.opacity='0.6';
+    cur.style.transform='scale(1)';
+  });
+});
+
+// NAV SCROLL
+window.addEventListener('scroll',()=>{
+  document.getElementById('nav').classList.toggle('scrolled',scrollY>60);
+});
+
+// COUNTDOWN
+let tot=8*3600+45*60+30;
+setInterval(()=>{
+  tot=Math.max(0,tot-1);
+  document.getElementById('h').textContent=String(Math.floor(tot/3600)).padStart(2,'0');
+  document.getElementById('m').textContent=String(Math.floor((tot%3600)/60)).padStart(2,'0');
+  document.getElementById('s').textContent=String(tot%60).padStart(2,'0');
+},1000);
+
+// FILTROS
+function filtrar(btn,cat){
+  document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.prod-card').forEach(c=>{
+    c.style.display=(cat==='todos'||c.dataset.cat===cat)?'block':'none';
+  });
+}
+
+// ADD TO CART
+function addCart(btn){
+  const orig=btn.textContent;
+  btn.textContent='✓';
+  btn.style.background='var(--gold)';
+  setTimeout(()=>{btn.textContent=orig;btn.style.background='';},1400);
+}
+
+// SEND MSG
+function sendMsg(btn){
+  btn.textContent='✓ Mensaje enviado — Te contactaremos pronto';
+  btn.style.background='#1c4a2e';
+  setTimeout(()=>{btn.textContent='Enviar mensaje';btn.style.background='';},3000);
+}
+
+// SCROLL REVEAL
+const obs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('shown');});
+},{threshold:0.1});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+</script>
+</body>
+</html>
